@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho A4 - IA e Encarecimento dos Chips</title>
+
+    <link rel="stylesheet" href="cssapresentacao.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">A4 - Sistemas Computacionais</h1>
+
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#ia">IA</a>
+                <a href="#ml">ML/DL</a>
+                <a href="#treinamento">Treinamento</a>
+                <a href="#von-neumann">Arquitetura</a>
+                <a href="#cpu">CPU</a>
+                <a href="#memoria">Memória</a>
+                <a href="#gpu">GPU</a>
+                <a href="#ram-cara">Preço da RAM</a>
+                <a href="#redes">Redes</a>
+                <a href="#impactos">Impactos</a>
+                <a href="#conclusao">Conclusão</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SECTION 1 -->
+        <section class="section hero" id="inicio">
+            <div class="section-content">
+                <h2>Inteligência Artificial e o Encarecimento dos Chips</h2>
+
+                <p class="subtitle">
+                    Trabalho Avaliativo A4 - Sistemas Computacionais e Aplicações
+                </p>
+
+                <p>
+                    Este trabalho apresenta uma análise sobre como a Inteligência Artificial (IA) aumentou a demanda por
+                    hardware e infraestrutura computacional. Esse crescimento impactou diretamente o preço de componentes
+                    como memória RAM, GPUs e chips semicondutores.
+                </p>
+
+                <div class="info-box">
+                    <p><strong>Aluno:</strong> Seu Nome Aqui</p>
+                    <p><strong>Turma:</strong> 4169CMPN1B1</p>
+                    <p><strong>Disciplina:</strong> Sistemas Computacionais e Aplicações</p>
+                </div>
+            </div>
+
+            <div class="section-image">
+                <img src="chip.jpg" alt="Chip e semicondutores">
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="section" id="ia">
+            <div class="section-content">
+                <h2>O que é Inteligência Artificial?</h2>
+
+                <p>
+                    Inteligência Artificial (IA) é uma área da computação que desenvolve sistemas capazes de executar tarefas
+                    que normalmente exigiriam inteligência humana. Isso inclui reconhecimento de padrões, tomada de decisão,
+                    previsão e processamento de linguagem natural.
+                </p>
+
+                <p>
+                    A IA moderna funciona analisando grandes volumes de dados e aprendendo padrões, em vez de apenas seguir
+                    regras fixas programadas manualmente.
+                </p>
+
+                <h3>Exemplos práticos</h3>
+                <ul>
+                    <li>ChatGPT e chatbots</li>
+                    <li>Recomendação de vídeos (YouTube e TikTok)</li>
+                    <li>Recomendação de músicas (Spotify)</li>
+                    <li>Reconhecimento facial em celulares</li>
+                    <li>Carros autônomos</li>
+                </ul>
+            </div>
+
+            <div class="section-image">
+                <img src="ai.jpg" alt="Representação de Inteligência Artificial">
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="section alt" id="ml">
+            <div class="section-content">
+                <h2>IA Tradicional, Machine Learning e Deep Learning</h2>
+
+                <p>
+                    Existem diferentes formas de desenvolver Inteligência Artificial. As principais são IA baseada em regras,
+                    Machine Learning e Deep Learning.
+                </p>
+
+                <h3>IA Tradicional</h3>
+                <p>
+                    Baseada em regras criadas por programadores. Exemplo: "Se o usuário clicar em X, execute Y".
+                    Essa abordagem funciona para tarefas simples, mas não se adapta bem a problemas complexos.
+                </p>
+
+                <h3>Machine Learning</h3>
+                <p>
+                    Machine Learning é o aprendizado de máquina. O sistema aprende padrões a partir de dados e exemplos.
+                    Um exemplo comum é um algoritmo que aprende a detectar spam em e-mails.
+                </p>
+
+                <h3>Deep Learning</h3>
+                <p>
+                    Deep Learning utiliza redes neurais profundas, com várias camadas, e é muito eficiente em tarefas como
+                    reconhecimento de imagem, áudio e linguagem.
+                </p>
+            </div>
+
+            <div class="section-image">
+                <img src="neural.jpg" alt="Rede neural artificial">
+            </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section class="section" id="treinamento">
+            <div class="section-content">
+                <h2>Treinamento e Inferência</h2>
+
+                <p>
+                    A IA moderna funciona em duas fases principais:
+                </p>
+
+                <h3>Treinamento</h3>
+                <p>
+                    O treinamento acontece quando o sistema analisa uma enorme quantidade de dados e ajusta seus parâmetros internos.
+                    Essa fase exige grande capacidade de processamento e muita memória.
+                </p>
+
+                <h3>Inferência</h3>
+                <p>
+                    A inferência é o uso do modelo já treinado para responder perguntas ou gerar resultados. Por exemplo,
+                    quando o ChatGPT responde uma pergunta, ele está realizando inferência.
+                </p>
+
+                <div class="highlight">
+                    <p><strong>Resumo:</strong> Treinamento = ensinar / Inferência = usar o conhecimento aprendido.</p>
+                </div>
+            </div>
+
+            <div class="section-image">
+                <img src="training.jpg" alt="Treinamento de IA">
+            </div>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section class="section alt" id="von-neumann">
+            <div class="section-content">
+                <h2>Arquitetura de Von Neumann</h2>
+
+                <p>
+                    A arquitetura de Von Neumann é o modelo clássico que descreve como computadores modernos funcionam.
+                    Ela define que dados e instruções ficam armazenados na mesma memória.
+                </p>
+
+                <h3>Componentes principais</h3>
+                <ul>
+                    <li><strong>CPU:</strong> processa e executa instruções</li>
+                    <li><strong>Memória:</strong> armazena programas e dados</li>
+                    <li><strong>Entrada:</strong> teclado, mouse e sensores</li>
+                    <li><strong>Saída:</strong> monitor, áudio e impressora</li>
+                    <li><strong>Barramentos:</strong> conectam todos os componentes</li>
+                </ul>
+            </div>
+
+            <div class="section-image">
+                <img src="architecture.jpg" alt="Arquitetura de Von Neumann">
+            </div>
+        </section>
+
+        <!-- SECTION 6 -->
+        <section class="section" id="cpu">
+            <div class="section-content">
+                <h2>CPU e Ciclo de Execução</h2>
+
+                <p>
+                    A CPU é responsável por executar instruções seguindo um ciclo chamado ciclo de instrução.
+                    Esse processo acontece bilhões de vezes por segundo.
+                </p>
+
+                <h3>Ciclo de instrução</h3>
+                <ol>
+                    <li><strong>Buscar:</strong> pegar a instrução na memória</li>
+                    <li><strong>Decodificar:</strong> interpretar a instrução</li>
+                    <li><strong>Executar:</strong> realizar a operação</li>
+                    <li><strong>Repetir:</strong> continuar o processo</li>
+                </ol>
+            </div>
+
+            <div class="section-image">
+                <img src="cpu.jpg" alt="Processador CPU">
+            </div>
+        </section>
+
+        <!-- SECTION 7 -->
+        <section class="section alt" id="memoria">
+            <div class="section-content">
+                <h2>Hierarquia de Memória</h2>
+
+                <p>
+                    Como não existe uma memória perfeita, os computadores usam uma hierarquia de memória para equilibrar
+                    custo, velocidade e capacidade.
+                </p>
+
+                <ul>
+                    <li><strong>Registradores:</strong> mais rápidos, dentro da CPU</li>
+                    <li><strong>Cache:</strong> memória rápida intermediária</li>
+                    <li><strong>RAM:</strong> memória principal do sistema</li>
+                    <li><strong>SSD/HD:</strong> armazenamento permanente</li>
+                </ul>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Velocidade</th>
+                            <th>Custo</th>
+                            <th>Capacidade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Registradores</td>
+                            <td>Altíssima</td>
+                            <td>Muito alto</td>
+                            <td>Muito baixa</td>
+                        </tr>
+                        <tr>
+                            <td>Cache</td>
+                            <td>Muito alta</td>
+                            <td>Alto</td>
+                            <td>Baixa</td>
+                        </tr>
+                        <tr>
+                            <td>RAM</td>
+                            <td>Alta</td>
+                            <td>Médio</td>
+                            <td>Média</td>
+                        </tr>
+                        <tr>
+                            <td>SSD/HD</td>
+                            <td>Baixa</td>
+                            <td>Baixo</td>
+                            <td>Muito alta</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="section-image">
+                <img src="ram.jpg" alt="Memória RAM">
+            </div>
+        </section>
+
+        <!-- SECTION 8 -->
+        <section class="section" id="gpu">
+            <div class="section-content">
+                <h2>GPU e Processamento Paralelo</h2>
+
+                <p>
+                    A GPU é um processador especializado em executar milhares de cálculos simultaneamente.
+                    Ela é essencial para inteligência artificial, pois modelos de IA realizam operações matemáticas repetitivas
+                    em grande escala.
+                </p>
+
+                <h3>CPU vs GPU</h3>
+                <ul>
+                    <li><strong>CPU:</strong> ótima para tarefas sequenciais e controle</li>
+                    <li><strong>GPU:</strong> ótima para tarefas paralelas e repetitivas</li>
+                </ul>
+            </div>
+
+            <div class="section-image">
+                <img src="gpu.jpg" alt="Placa de vídeo GPU">
+            </div>
+        </section>
+
+        <!-- SECTION 9 -->
+        <section class="section alt" id="ram-cara">
+            <div class="section-content">
+                <h2>Por que a RAM e os Chips ficaram mais caros?</h2>
+
+                <p>
+                    O aumento no preço da memória RAM e chips semicondutores está diretamente relacionado ao crescimento da IA
+                    e da computação em nuvem.
+                </p>
+
+                <h3>Principais fatores</h3>
+                <ul>
+                    <li><strong>Demanda alta:</strong> IA exige mais memória e mais servidores</li>
+                    <li><strong>Datacenters:</strong> empresas compram grandes quantidades de RAM</li>
+                    <li><strong>Fabricação difícil:</strong> chips exigem fábricas avançadas</li>
+                    <li><strong>Poucas fabricantes:</strong> mercado concentrado</li>
+                    <li><strong>Crises globais:</strong> logística e falta de componentes aumentam preços</li>
+                </ul>
+
+                <div class="highlight">
+                    <p>
+                        A IA aumentou o consumo de RAM, VRAM e semicondutores, elevando os preços no mercado.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-image">
+                <img src="datacenter.jpg" alt="Datacenter e servidores">
+            </div>
+        </section>
+
+        <!-- SECTION 10 -->
+        <section class="section" id="redes">
+            <div class="section-content">
+                <h2>Redes e Computação em Nuvem</h2>
+
+                <p>
+                    Muitos serviços de IA funcionam em servidores remotos. Para acessar esses serviços, os dados precisam
+                    ser transmitidos pela internet. Isso torna redes e comunicação essenciais.
+                </p>
+
+                <h3>Conceitos importantes</h3>
+                <ul>
+                    <li><strong>Bandwidth:</strong> capacidade máxima</li>
+                    <li><strong>Throughput:</strong> velocidade real</li>
+                    <li><strong>Latência:</strong> atraso de comunicação</li>
+                    <li><strong>Jitter:</strong> variação do atraso</li>
+                </ul>
+            </div>
+
+            <div class="section-image">
+                <img src="network.jpg" alt="Infraestrutura de rede">
+            </div>
+        </section>
+
+        <!-- SECTION 11 -->
+        <section class="section alt" id="impactos">
+            <div class="section-content">
+                <h2>Impactos no Mercado e no Consumidor</h2>
+
+                <p>
+                    O encarecimento dos chips afeta consumidores e empresas, pois quase todo equipamento moderno depende de
+                    semicondutores.
+                </p>
+
+                <ul>
+                    <li>Computadores e placas de vídeo mais caros</li>
+                    <li>Notebooks e celulares mais caros</li>
+                    <li>Empresas gastam mais com infraestrutura</li>
+                    <li>Serviços digitais podem encarecer</li>
+                </ul>
+            </div>
+
+            <div class="section-image">
+                <img src="market.jpg" alt="Mercado e tecnologia">
+            </div>
+        </section>
+
+        <!-- SECTION 12 -->
+        <section class="section" id="conclusao">
+            <div class="section-content">
+                <h2>Conclusão</h2>
+
+                <p>
+                    A Inteligência Artificial é uma tecnologia que depende de hardware poderoso, principalmente CPU, GPU e memória.
+                    Com a expansão do uso de IA no mundo, cresceu também a demanda por chips semicondutores.
+                </p>
+
+                <p>
+                    Como a fabricação desses chips é complexa e concentrada em poucas empresas, a alta demanda resulta em aumento
+                    de preços e dificuldade de abastecimento.
+                </p>
+
+                <div class="final-question">
+                    <h3>Pergunta Final</h3>
+                    <p>
+                        A tendência é que os computadores fiquem mais baratos ou mais caros com o crescimento da IA?
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-image">
+                <img src="future.jpg" alt="Futuro da tecnologia">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Trabalho A4 - Sistemas Computacionais e Aplicações | HTML5 e CSS3</p>
+    </footer>
+
+</body>
+</html> 
